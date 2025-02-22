@@ -15,3 +15,15 @@
 En total el proyecto tardo unas 29 horas, dividadas entre todas.
 
 Los retos que enfrentamos como equipo fueron la gestión de dependencias en Python, específicamente los conflictos de versiones entre bibliotecas, y errores de importación que afectaban la ejecución del código. Además, optimizar los parámetros del modelo de GridSearchCV sin complicarlo demasiado representó otro desafío. Para resolver estos problemas, identificamos y reducimos las variables clave en la búsqueda de hiperparámetros, además de reinstalar paquetes problemáticos y reiniciar el entorno para evitar conflictos. En este proceso y utilizamos ChatGPT para diagnosticar errores, recibir sugerencias sobre las mejores prácticas en el ajuste de modelos.
+
+***Puntos a mejorar para la siguiente entrega del proyecto***
+
+**Gestión de dependencias**: Establecer un entorno virtual con versiones específicas de las bibliotecas utilizadas para evitar conflictos y asegurar reproducibilidad.
+
+**Optimización del modelo**: Refinar la selección de hiperparámetros en GridSearchCV, enfocándonos en los más relevantes para mejorar el rendimiento sin aumentar innecesariamente la complejidad.
+
+**Documentación estructurada**: Mantener una mejor organización en secciones claras sobre avances, retos y soluciones implementadas.
+
+**Trabajo en equipo**: Mejorar la comunicación y distribución de tareas para que cada miembro pueda enfocarse en áreas específicas del proyecto y evitar redundancias.
+
+**Automatización de pruebas**: Implementar pruebas para verificar la correcta instalación de dependencias y la funcionalidad del código antes de ejecutar modelos complejos.
