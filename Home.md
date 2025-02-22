@@ -18,12 +18,12 @@ Los retos que enfrentamos como equipo fueron la gestión de dependencias en Pyth
 
 ***Puntos a mejorar para la siguiente entrega del proyecto***
 
-**Gestión de dependencias**: Establecer un entorno virtual con versiones específicas de las bibliotecas utilizadas para evitar conflictos y asegurar reproducibilidad.
+| **Aspecto**                 | **Descripción** |
+|-----------------------------|----------------|
+| **Gestión de dependencias** | Establecer un entorno virtual con versiones específicas de las bibliotecas utilizadas para evitar conflictos y asegurar reproducibilidad. |
+| **Optimización del modelo** | Refinar la selección de hiperparámetros en GridSearchCV, enfocándonos en los más relevantes para mejorar el rendimiento sin aumentar innecesariamente la complejidad. |
+| **Documentación estructurada** | Mantener una mejor organización en secciones claras sobre avances, retos y soluciones implementadas. |
+| **Trabajo en equipo** | Mejorar la comunicación y distribución de tareas para que cada miembro pueda enfocarse en áreas específicas del proyecto y evitar redundancias. |
+| **Automatización de pruebas** | Implementar pruebas para verificar la correcta instalación de dependencias y la funcionalidad del código antes de ejecutar modelos complejos. |
 
-**Optimización del modelo**: Refinar la selección de hiperparámetros en GridSearchCV, enfocándonos en los más relevantes para mejorar el rendimiento sin aumentar innecesariamente la complejidad.
 
-**Documentación estructurada**: Mantener una mejor organización en secciones claras sobre avances, retos y soluciones implementadas.
-
-**Trabajo en equipo**: Mejorar la comunicación y distribución de tareas para que cada miembro pueda enfocarse en áreas específicas del proyecto y evitar redundancias.
-
-**Automatización de pruebas**: Implementar pruebas para verificar la correcta instalación de dependencias y la funcionalidad del código antes de ejecutar modelos complejos.
