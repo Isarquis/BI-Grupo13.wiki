@@ -6,11 +6,14 @@
 
 ### Trabajo en equipo
 
-**Líder de proyecto**: *Maria Alejandra Londoño*  33,3% Está a cargo de la gestión del proyecto. El algoritmo trabajado fue Decision Tree Classifier
+## Roles en el Proyecto
 
-**Líder de datos**: *Angelica Ortiz* 33,3% Se encarga de gestionar los datos que se van a usar en el proyecto y de las asignaciones de tareas sobre datos.  El algoritmo trabajado fue Random Forest
+| **Rol**                 | **Nombre**                | **Responsabilidades**                                        | **Algoritmo trabajado**           | **Porcentaje de contribución** |
+|-------------------------|--------------------------|--------------------------------------------------------------|-----------------------------------|-------------------------------|
+| **Líder de proyecto**   | Maria Alejandra Londoño  | Gestión del proyecto.                                        | Decision Tree Classifier         | 33.3%                         |
+| **Líder de datos**      | Angelica Ortiz          | Gestión de datos y asignación de tareas sobre datos.        | Random Forest                    | 33.3%                         |
+| **Líder de analítica**  | Isabela Sarquis         | Gestión de tareas de analítica del grupo.                   | Multinomial Naive Bayes          | 33.3%                         |
 
-**Líder de analítica**: *Isabela Sarquis* 33,3% Se encarga de gestionar las tareas de analítica del grupo. El algoritmo trabajado fue Multinomial naive Bayes
 
 En total el proyecto tardo unas 29 horas, dividadas entre todas.
 
