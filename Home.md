@@ -10,7 +10,6 @@ Descargar el documento **Canvas** aquí:
 
 ### Trabajo en equipo
 
-## Roles en el Proyecto
 
 | **Rol**                 | **Nombre**                | **Responsabilidades**                                        | **Algoritmo trabajado**           | **Porcentaje de contribución** |
 |-------------------------|--------------------------|--------------------------------------------------------------|-----------------------------------|-------------------------------|
