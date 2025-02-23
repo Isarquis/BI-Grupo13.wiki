@@ -37,7 +37,9 @@ Los retos que enfrentamos como equipo fueron la gestión de dependencias en Pyth
 [nuevos_datos_con_label (2).csv](https://github.com/user-attachments/files/18926795/nuevos_datos_con_label.2.csv)
 
 ***Archivo de los modelos***
+
 [Colab]( https://github.com/Isarquis/BI-Grupo13/blob/main/Proyecto1Etapa1%20(3).ipynb)
 
 ***Video***
+
 [Video]( https://github.com/Isarquis/BI-Grupo13/blob/main/d46ebe18-1d6d-4f29-b6ea-17aa9a5565ee.MP4)
