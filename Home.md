@@ -5,7 +5,7 @@
 ### Canvas
 
 Descargar el documento **Canvas** aquí:  
-[Canvas]( CanvasML v1.2.1 (1).docx )
+[Canvas]( https://github.com/Isarquis/BI-Grupo13/blob/main/CanvasML%20v1.2.1%20(1).docx )
 
 
 ### Trabajo en equipo
