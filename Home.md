@@ -33,7 +33,8 @@ Los retos que enfrentamos como equipo fueron la gestión de dependencias en Pyth
 | **Trabajo en equipo** | Mejorar la comunicación y distribución de tareas para que cada miembro pueda enfocarse en áreas específicas del proyecto y evitar redundancias. |
 | **Automatización de pruebas** | Implementar pruebas para verificar la correcta instalación de dependencias y la funcionalidad del código antes de ejecutar modelos complejos. |
 
-### COLAB
+***El archivo con las predicciones realizadas***
 
-[Colab con los modelos]( https://colab.research.google.com/drive/1-7eIr9YN4d48q3_x7Jspasmx9p-YGusM?usp=sharing#scrollTo=-SFzHZhxPGWC )
+[nuevos_datos_con_label (2).csv](https://github.com/user-attachments/files/18926795/nuevos_datos_con_label.2.csv)
+
 
