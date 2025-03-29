@@ -1,9 +1,12 @@
-## Documentación| **Rol**                                                     | **Nombre**             | **Responsabilidades**                                     | **Porcentaje de contribución** |
+## Documentación 
+## Trabajo en equipo
+| **Rol**                                                     | **Nombre**             | **Responsabilidades**                                     | **Porcentaje de contribución** |
 |------------------------------------------------------------|-----------------------|-----------------------------------------------------------|-------------------------------|
 | **Líder de proyecto**                                      | Angélica Ortiz       | Gestión del proceso del proyecto.                        | 25%                           |
 | **Ingeniero de datos**                                     | Angélica Ortiz       | Velar por la calidad del proceso de automatización del modelo. | 25%                           |
 | **Ingeniero de software (diseño de la aplicación y resultados)** | Isabella Sarquis     | Liderar el diseño de la aplicación y el video.          | 25%                           |
 | **Ingeniero de software (desarrollo de la aplicación final)** | Isabella Sarquis     | Gestionar la construcción de la aplicación.             | 25%                           |
+
 
 
 En total el proyecto tardo unas 40 horas, dividadas entre las dos integrantes del grupo. 18 horas para el funcionamiento correcto del modelo, 18 horas para el diseño y conexión del front con el modelo, 2 horas para redacción del informe y 2 horas en grabación y edición del video. 
@@ -17,13 +20,13 @@ En este proceso se hizo uso de ChatGPT con el fin de resolver errores que no con
 
 ***Puntos a mejorar para la siguiente entrega del proyecto***
 
-| **Aspecto**                 | **Descripción** |
-|-----------------------------|----------------|
-| **Gestión de dependencias** | Establecer un entorno virtual con versiones específicas de las bibliotecas utilizadas para evitar conflictos y asegurar reproducibilidad. |
-| **Optimización del modelo** | Refinar la selección de hiperparámetros en GridSearchCV, enfocándonos en los más relevantes para mejorar el rendimiento sin aumentar innecesariamente la complejidad. |
-| **Documentación estructurada** | Mantener una mejor organización en secciones claras sobre avances, retos y soluciones implementadas. |
-| **Trabajo en equipo** | Mejorar la comunicación y distribución de tareas para que cada miembro pueda enfocarse en áreas específicas del proyecto y evitar redundancias. |
-| **Automatización de pruebas** | Implementar pruebas para verificar la correcta instalación de dependencias y la funcionalidad del código antes de ejecutar modelos complejos. |
+| **Aspecto**                 | **Descripción** | **Compromisos**
+|-----------------------------|----------------|----------------|
+| **Manejo de las ramas en GitHub** | Para evitar sobreescribir código o eliminar funcionalidades |Crear ramas por funcionalidades y manejarlo con merge|
+| **Acuerdo de reuniones** | Para facilitar el trabajo en equipo, podría ser util reuniones productivas.|Establecer reuniones a lo largo de las semanas de las entregas para ordenar qué hace falta|
+| **Documentación estructurada** | Mantener una mejor organización del código.|Comentar el código para facilitar el mantenimiento.|
+| **Trabajo en equipo** | Mejorar la comunicación y distribución de tareas para que cada miembro pueda enfocarse en áreas específicas del proyecto y evitar redundancias. |Asignar debidamente las tareas al iniciar el proyecto.|
+
 
 ***El archivo con las predicciones realizadas***
 
