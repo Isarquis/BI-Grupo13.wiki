@@ -9,7 +9,7 @@
 
 
 
-En total el proyecto tardo unas 40 horas, dividadas entre las dos integrantes del grupo. 18 horas para el funcionamiento correcto del modelo, 18 horas para el diseño y conexión del front con el modelo, 2 horas para redacción del informe y 2 horas en grabación y edición del video. 
+En total el proyecto tardo unas 40 horas, divididas entre las dos integrantes del grupo. 18 horas para el funcionamiento correcto del modelo, 18 horas para el diseño y conexión del front con el modelo, 2 horas para redacción del informe y 2 horas en grabación y edición del video. 
 
 Los retos como equipo de esta entrega fueron: 
 1. El desconocimiento del funcionamiento de los frameworks utilizados, por ejemplo, para el front se intentó con React, pero se terminó usando Flask por facilidad en la importación de estilos. 
