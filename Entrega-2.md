@@ -29,6 +29,8 @@ En este proceso se hizo uso de ChatGPT con el fin de resolver errores que no con
 
 ### Video: 
 https://uniandes-my.sharepoint.com/:v:/g/personal/a_ortizb2_uniandes_edu_co/EdAx_o1AVPFDtLWrk_d7dFABm9iKwaXFNmIDlfMOndoeaw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=TEdkj1
+Documento:
 
+[Proyecto1Etapa2.pdf](https://github.com/user-attachments/files/19523612/Proyecto1Etapa2.pdf)
 
 
