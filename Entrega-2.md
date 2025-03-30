@@ -26,7 +26,8 @@ En este proceso se hizo uso de ChatGPT con el fin de resolver errores que no con
 | **Acuerdo de reuniones** | Para facilitar el trabajo en equipo, podría ser util reuniones productivas.|Establecer reuniones a lo largo de las semanas de las entregas para ordenar qué hace falta|
 | **Documentación estructurada** | Mantener una mejor organización del código.|Comentar el código para facilitar el mantenimiento.|
 | **Trabajo en equipo** | Mejorar la comunicación y distribución de tareas para que cada miembro pueda enfocarse en áreas específicas del proyecto y evitar redundancias. |Asignar debidamente las tareas al iniciar el proyecto.|
-Video: 
+
+### Video: 
 https://uniandes-my.sharepoint.com/:v:/g/personal/a_ortizb2_uniandes_edu_co/EdAx_o1AVPFDtLWrk_d7dFABm9iKwaXFNmIDlfMOndoeaw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=TEdkj1
 
 
